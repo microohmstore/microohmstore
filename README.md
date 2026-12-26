@@ -25,6 +25,16 @@ We publish tested, beginner-to-advanced open-source **Arduino & ESP32 starter sk
 
 ---
 
+## 🖨️ Free 3D-Printable Electronics Accessories (Printables)
+
+Download our original, support-free STL designs on **[Printables (@MicroOhmElec_5922752)](https://www.printables.com/@MicroOhmElec_5922752)**:
+
+- **[Arduino UNO R3 Lab Bench Protective Tray (No Screws Needed)](https://www.printables.com/model/1979556-arduino-uno-r3-lab-bench-protective-tray-no-screws)**
+- **[HC-SR04 Ultrasonic Sensor Desk & Testing Stand](https://www.printables.com/model/1979560-hc-sr04-ultrasonic-sensor-desk-testing-stand)**
+- **[Soldering Tips (900M) & Small Electronics Parts Bench Organizer](https://www.printables.com/model/1979564-soldering-tips-900m-small-electronics-parts-bench)**
+
+---
+
 ## 📦 Main Store Categories | أقسام المتجر الرئيسية
 
 | Category | القسم | Direct Link |
